@@ -1,0 +1,17 @@
+{
+ "name": "cplan_rrtstar",
+ "group": "PLAN",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "works, better than the reference",
+ "metric": "planning success",
+ "value": 0.99,
+ "chance": 0.38,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.056,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-18 13:12",
+ "notes": "100 maps; path length / A* = 0.958"
+}
